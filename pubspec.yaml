@@ -1,0 +1,47 @@
+name: context_aware_recipe_discovery
+description: "Context-aware recipe discovery with offline-first experience."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Networking
+  dio: ^5.7.0
+  connectivity_plus: ^6.0.0
+
+  # Local Storage
+  hive_flutter: ^1.1.0
+
+  # Image Caching
+  cached_network_image: ^3.4.1
+
+  # Location
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # Notifications
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+
+  # UI
+  shimmer: ^3.0.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

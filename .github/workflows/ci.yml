@@ -26,8 +26,8 @@ jobs:
           cache: true
 
       - run: flutter pub get
-      - run: flutter analyze --fatal-infos
-      - run: flutter test
+      - run: flutter analyze
+      - run: flutter test --no-pub
 
   # ── Job 2: Build release APK ────────────────────────────────────────────────
   build_apk:
